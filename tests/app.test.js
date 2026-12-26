@@ -2,7 +2,7 @@ const { validateStudent } = require("../app");
 
 test("accepte un étudiant avec des données valides", () => {
   const result = validateStudent("Sara Amrani", "sara@example.com");
-  expect(result.valid).toBe(false);
+  expect(result.valid).toBe(true);
 });
 
 test("refuse un nom vide", () => {
